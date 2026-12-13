@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 160" role="img" aria-label="Illustration of a Golden Retriever">
+  <rect width="200" height="160" rx="16" fill="#fdf3dc"/>
+  <ellipse cx="100" cy="150" rx="74" ry="6" fill="#ead8b0"/>
+  <!-- body -->
+  <ellipse cx="112" cy="102" rx="56" ry="30" fill="#e0a548" stroke="#9a6a22" stroke-width="2"/>
+  <!-- feathered chest -->
+  <path d="M66 100 Q60 120 72 128 Q80 116 78 102 Z" fill="#f2c477"/>
+  <!-- legs -->
+  <rect x="70" y="118" width="12" height="28" rx="5" fill="#e0a548" stroke="#9a6a22" stroke-width="2"/>
+  <rect x="146" y="118" width="12" height="28" rx="5" fill="#e0a548" stroke="#9a6a22" stroke-width="2"/>
+  <!-- fluffy tail -->
+  <path d="M164 92 Q192 90 186 118 Q176 104 164 104 Z" fill="#f2c477" stroke="#9a6a22" stroke-width="2"/>
+  <!-- head -->
+  <circle cx="62" cy="70" r="26" fill="#e0a548" stroke="#9a6a22" stroke-width="2"/>
+  <ellipse cx="44" cy="80" rx="15" ry="11" fill="#f2c477" stroke="#9a6a22" stroke-width="2"/>
+  <path d="M74 52 Q94 62 84 92 Q70 86 70 66 Z" fill="#c98a2e"/>
+  <circle cx="56" cy="64" r="3.5" fill="#2b2b2b"/>
+  <ellipse cx="32" cy="78" rx="5" ry="4" fill="#2b2b2b"/>
+  <path d="M38 88 Q44 93 50 88" stroke="#2b2b2b" stroke-width="2" fill="none"/>
+</svg>

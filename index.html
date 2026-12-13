@@ -73,9 +73,16 @@
           <li>Stage: <strong id="pet-stage"></strong></li>
           <li>Happiness: <strong id="pet-happiness"></strong> / 100</li>
         </ul>
+        <div class="growth">
+          <span class="growth-label">Growth:</span>
+          <div class="growth-track" aria-hidden="true"><div id="growth-bar" class="growth-bar"></div></div>
+          <img id="pet-picture" class="pet-picture" src="assets/beagle.svg" alt="">
+        </div>
         <div class="buttons">
           <button type="button" id="feed-button">Feed</button>
           <button type="button" id="play-button">Play</button>
+          <button type="button" id="next-day-button">Next Day</button>
+          <button type="button" id="start-over-button" class="secondary">Start Over</button>
         </div>
       </div>
     </section>

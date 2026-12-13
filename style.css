@@ -43,3 +43,18 @@ button:focus-visible, input:focus-visible, select:focus-visible { outline: 3px s
 .pet-title { font-size: 1.3rem; font-weight: 700; margin: 0.25rem 0; overflow-wrap: anywhere; }
 .pet-stats { list-style: none; padding: 0; display: flex; flex-wrap: wrap; gap: 1rem; }
 .buttons { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+
+/* Growth indicator: three clearly different sizes for Puppy, Young Dog and Adult Dog */
+.growth { display: flex; align-items: center; flex-wrap: wrap; gap: 0.75rem; margin: 0.5rem 0 1rem; }
+.growth-label { font-weight: 600; }
+.growth-track { width: 180px; height: 14px; background: #e3e8dc; border-radius: 7px; overflow: hidden; }
+.growth-bar { height: 100%; background: #5b8c3a; transition: width 0.3s; }
+.pet-picture { height: auto; transition: width 0.3s; }
+.stage-puppy .growth-bar { width: 33%; }
+.stage-young .growth-bar { width: 66%; }
+.stage-adult .growth-bar { width: 100%; }
+.stage-puppy .pet-picture { width: 70px; }
+.stage-young .pet-picture { width: 110px; }
+.stage-adult .pet-picture { width: 150px; }
+button.secondary { background: #8a6f5a; }
+button.secondary:hover { background: #6f5847; }

@@ -45,6 +45,40 @@
         </article>
       </div>
     </section>
+
+    <section id="my-dog" aria-labelledby="my-dog-title">
+      <h2 id="my-dog-title">My Virtual Dog</h2>
+
+      <form id="adopt-form" novalidate>
+        <div class="field">
+          <label for="breed-select">Breed</label>
+          <select id="breed-select">
+            <option value="Beagle">Beagle</option>
+            <option value="Golden Retriever">Golden Retriever</option>
+            <option value="Poodle">Poodle</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="dog-name">Dog name (1–20 characters)</label>
+          <input id="dog-name" type="text" maxlength="20" autocomplete="off">
+        </div>
+        <button type="submit" id="adopt-button">Adopt</button>
+        <p id="name-message" class="message" role="alert"></p>
+      </form>
+
+      <div id="pet-panel" class="pet-panel" hidden>
+        <p class="pet-title"><span id="pet-name"></span> the <span id="pet-breed"></span></p>
+        <ul class="pet-stats">
+          <li>Day: <strong id="pet-day"></strong></li>
+          <li>Stage: <strong id="pet-stage"></strong></li>
+          <li>Happiness: <strong id="pet-happiness"></strong> / 100</li>
+        </ul>
+        <div class="buttons">
+          <button type="button" id="feed-button">Feed</button>
+          <button type="button" id="play-button">Play</button>
+        </div>
+      </div>
+    </section>
   </main>
 
   <script src="script.js"></script>
